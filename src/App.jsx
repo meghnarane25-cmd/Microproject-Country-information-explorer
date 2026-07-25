@@ -4,7 +4,6 @@ import SearchBar from "./components/SearchBar";
 import CountryCard from "./components/CountryCard";
 import PopulationChart from "./components/PopulationChart";
 import Footer from "./components/Footer";
-import Dashboard from "./components/Dashboard";
 import "bootstrap/dist/js/bootstrap.bundle.min.js";
 
 function App() {
